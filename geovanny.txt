@@ -1,0 +1,4 @@
+Nombre: Ángel Geovanny
+Edad: 20
+Fecha de nacimiento: 06/10/2005
+Color favorito: Negro
